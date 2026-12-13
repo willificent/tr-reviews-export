@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Export the reviews shown on a public TaskRabbit Tasker profile.
 
-    ./scrape_tr_reviews.py --slug william-s--162 --tasker 17288088 --out reviews.json
+    ./scrape_tr_reviews.py --slug example-tasker-42 --tasker 12345678 --out reviews.json
 
 Writes reviews.json plus reviews.csv beside it: one row per review, newest first,
 with the reviewer name as the platform displays it, the date, the star rating and
@@ -54,7 +54,7 @@ def local_date(unix_ts):
 
 def main():
     parser = argparse.ArgumentParser(description="Export reviews from a public TaskRabbit profile.")
-    parser.add_argument("--slug", required=True, help="profile slug, e.g. william-s--162")
+    parser.add_argument("--slug", required=True, help="profile slug, e.g. example-tasker-42")
     parser.add_argument("--tasker", required=True, type=int, help="numeric tasker id (bff.id)")
     parser.add_argument("--out", default="reviews.json", help="JSON output path (CSV goes beside it)")
     parser.add_argument("--pause", type=float, default=0.35, help="seconds between requests")

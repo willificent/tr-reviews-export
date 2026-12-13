@@ -8,9 +8,9 @@ profile is a Next.js app, and the list it renders comes from the site's own JSON
 Every "next page" click in the browser is a plain GET, so the whole list is a loop.
 
 ```
-$ ./scrape_tr_reviews.py --slug william-s--162 --tasker 17288088 --out reviews.json
-William S. | rating 5.0 | 847 tasks | 17 categories
-unique reviews: 243 (171 with text) -> reviews.json, reviews.csv
+$ ./scrape_tr_reviews.py --slug example-tasker-42 --tasker 12345678 --out reviews.json
+Sam T. | rating 4.9 | 412 tasks | 9 categories
+unique reviews: 96 (63 with text) -> reviews.json, reviews.csv
 ```
 
 ## What you get
@@ -41,7 +41,7 @@ GET /next-api/trpc/page.tasker.profile?batch=1&input={"0":{"json":{"locale":"en-
 
 # 2. reviews: one page at a time, per category
 GET /next-api/trpc/page.tasker.categoryReviews?batch=1&input={"0":{"json":{
-      "categoryId":514,"locale":"en-US","page":1,"taskerId":17288088}}}
+      "categoryId":514,"locale":"en-US","page":1,"taskerId":12345678}}}
 ```
 
 The second returns `bff.reviews[]` (`poster.displayName`, unix `createdAt`,
