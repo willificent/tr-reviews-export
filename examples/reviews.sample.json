@@ -1,0 +1,23 @@
+[
+ {
+  "id": 10000001,
+  "date": "2026-11-29",
+  "rating": 5,
+  "name": "A. Client",
+  "text": "Fixed the door that had been sticking since spring. On time, cleaned up, explained what caused it."
+ },
+ {
+  "id": 10000002,
+  "date": "2026-11-21",
+  "rating": 5,
+  "name": "B. Client",
+  "text": "Quick, friendly, and the shelf is dead level."
+ },
+ {
+  "id": 10000003,
+  "date": "2026-11-05",
+  "rating": 5,
+  "name": "C. Client",
+  "text": ""
+ }
+]
